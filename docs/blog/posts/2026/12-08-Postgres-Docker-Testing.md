@@ -97,3 +97,21 @@ Download the JDBC driver if ActiveGate is not being used for the testing, [Postg
 Host is reachable
 Connection through JDBC successfull!
 ```
+
+## Run the Tool in Dynatrace ActiveGate
+
+Transfer the whole directory with the compiled class into the ActiveGate server (Linux). 
+
+```Bash
+export PATH=/opt/dynatrace/gateway/jre/bin:$PATH # (1)!
+```
+
+1. To use the ActiveGate JRE to run the tool.
+
+Run the tool without specifying the driver path. It will make use of the JDBC driver `.jar` file in the ActiveGate.
+
+```Bash
+./run.sh details \
+  -cs jdbc:postgresql://localhost:5432/testdb \
+  -u postgres -p testpass -t 30 
+```
