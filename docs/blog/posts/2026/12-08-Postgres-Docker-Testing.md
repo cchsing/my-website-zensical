@@ -115,3 +115,6 @@ Run the tool without specifying the driver path. It will make use of the JDBC dr
   -cs jdbc:postgresql://localhost:5432/testdb \
   -u postgres -p testpass -t 30 
 ```
+
+!!! tip
+    There might be some line endings problem with the `./run.sh`. Fix with `sed -i 's/\r$//' ./run.sh`.

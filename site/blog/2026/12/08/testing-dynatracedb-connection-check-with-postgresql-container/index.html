@@ -623,10 +623,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#getting-the-image-and-create-1-instance" class="md-nav__link">
+  <a href="#getting-the-image-and-create-single-instance" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Getting the Image and Create 1 Instance
+        Getting the Image and Create Single Instance
       </span>
     </span>
   </a>
@@ -1008,10 +1008,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#getting-the-image-and-create-1-instance" class="md-nav__link">
+  <a href="#getting-the-image-and-create-single-instance" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Getting the Image and Create 1 Instance
+        Getting the Image and Create Single Instance
       </span>
     </span>
   </a>
@@ -1252,10 +1252,10 @@
 
 
 <h1 id="testing-dynatracedb-connection-check-with-postgresql-container">Testing <code>Dynatrace/db-connection-check</code> with PostgreSQL Container<a class="headerlink" href="#testing-dynatracedb-connection-check-with-postgresql-container" title="Permanent link">&para;</a></h1>
-<p>This is to document the useful commands and step-by-step guide. This is for the setup in VSCode, PowerShell, and Docker Desktop to test the Dynatrace <code>db-connection-check</code> tool. </p>
+<p>This is to document the useful commands and step-by-step guide. The whole setup is in VSCode, PowerShell, and Docker Desktop to test the Dynatrace <code>db-connection-check</code> tool. </p>
 <!-- more -->
 
-<h2 id="getting-the-image-and-create-1-instance">Getting the Image and Create 1 Instance<a class="headerlink" href="#getting-the-image-and-create-1-instance" title="Permanent link">&para;</a></h2>
+<h2 id="getting-the-image-and-create-single-instance">Getting the Image and Create Single Instance<a class="headerlink" href="#getting-the-image-and-create-single-instance" title="Permanent link">&para;</a></h2>
 <div class="language-PowerShell highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">docker</span> <span class="n">pull</span> <span class="n">postgres</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">docker</span> <span class="n">run</span> <span class="p">-</span><span class="n">-name</span> <span class="nb">test-postgres</span> <span class="p">`</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  <span class="n">-e</span> <span class="n">POSTGRES_PASSWORD</span><span class="p">=</span><span class="n">testpass</span> <span class="p">`</span>
@@ -1332,6 +1332,10 @@
 </span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span>-cs<span class="w"> </span>jdbc:postgresql://localhost:5432/testdb<span class="w"> </span><span class="se">\</span>
 </span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">  </span>-u<span class="w"> </span>postgres<span class="w"> </span>-p<span class="w"> </span>testpass<span class="w"> </span>-t<span class="w"> </span><span class="m">30</span><span class="w"> </span>
 </span></code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>There might be some line endings problem with the <code>./run.sh</code>. Fix with <code>sed -i 's/\r$//' ./run.sh</code>.</p>
+</div>
 
   
 
