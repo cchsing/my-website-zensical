@@ -15,7 +15,7 @@ links:
 This is to document the useful commands and step-by-step guide. The whole setup is in VSCode, PowerShell, and Docker Desktop to test the Dynatrace `db-connection-check` tool. 
 <!-- more -->
 
-## Getting the Image and Create 1 Instance
+## Getting the Image and Create Single Instance
 
 ```PowerShell
 docker pull postgres
