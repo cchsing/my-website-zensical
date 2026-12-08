@@ -5,8 +5,9 @@ authors:
 categories:
   - Tutorial
 links:
-  - career/index.md
-  - index.md
+  - Dynatrace/db-connection-check: https://github.com/Dynatrace/db-connection-check
+  - Download the Microsoft Build of OpenJDK: https://learn.microsoft.com/en-us/java/openjdk/download
+  - PostgreSQL JDBC Driver: https://jdbc.postgresql.org/download/
 ---
 
 # Create a Simple PostgreSQL DB with Docker for `Dynatrace/db-connection-check` Testing
@@ -42,6 +43,45 @@ cd .\db-connection-check
 .\build.bat
 ```
 
+```title="output"
+db-connection-check
+└───connectionTool
+    │   Main.class
+    │   
+    ├───cmd
+    │       ConfigArguments.class
+    │       DetailsArgument.class
+    │       HelpArgument.class
+    │       
+    ├───constants
+    │       ConnectionConstant.class
+    │       DriverPathProvider.class
+    │       SSLConstant.class
+    │       
+    ├───endpoints
+    │       DatabaseProvider.class
+    │       DB2Endpoint.class
+    │       DetailsProvider$1.class
+    │       DetailsProvider.class
+    │       HanaDBEndpoint.class
+    │       IConnection.class
+    │       MSQLEndpoint.class
+    │       MySQLEndpoint.class
+    │       OracleEndpoint.class
+    │       PostgreSQLEndpoint.class
+    │       SnowflakeEndpoint.class
+    │       
+    ├───exceptions
+    │       DriverNotFoundException.class
+    │       
+    └───utills
+            ConnectionMode.class
+            DriverLoader$1.class
+            DriverLoader.class
+            LogSaver.class
+            Verifier.class
+```
+
 ## Test Run the Tool
 
 Download the JDBC driver if ActiveGate is not being used for the testing, [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/download/). Place the `.jar` file in `.\drivers\` directory. Execute the `run.bat` to test the connection. 
@@ -51,4 +91,9 @@ Download the JDBC driver if ActiveGate is not being used for the testing, [Postg
   -cs jdbc:postgresql://localhost:5432/testdb `
   -u postgres -p testpass -t 30 `
   -dp "D:\GitHub-Repositories\db-connection-check\drivers"
+```
+
+```title="output"
+Host is reachable
+Connection through JDBC successfull!
 ```
