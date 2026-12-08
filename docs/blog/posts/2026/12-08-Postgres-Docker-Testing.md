@@ -10,7 +10,7 @@ links:
   - PostgreSQL JDBC Driver: https://jdbc.postgresql.org/download/
 ---
 
-# Create a Simple PostgreSQL DB with Docker for `Dynatrace/db-connection-check` Testing
+# Testing `Dynatrace/db-connection-check` with PostgreSQL Container
 
 This is to document the useful commands and step-by-step guide. This is for the setup in VSCode, PowerShell, and Docker Desktop to test the Dynatrace `db-connection-check` tool. 
 <!-- more -->
