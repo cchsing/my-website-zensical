@@ -39,13 +39,16 @@ Build the tool with Java. Please ensure the OpenJDK is installed and it can be f
 
 ```PowerShell
 cd .\db-connection-check
-./build.bat
+.\build.bat
 ```
 
 ## Test Run the Tool
 
 Download the JDBC driver if ActiveGate is not being used for the testing, [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/download/). Place the `.jar` file in `.\drivers\` directory. Execute the `run.bat` to test the connection. 
 
-```
-run.bat details -cs jdbc:postgresql://localhost:5432/testdb -u postgres -p testpass -t 30 -dp "D:\GitHub-Repositories\db-connection-check\drivers"
+```PowerShell
+.\run.bat details `
+  -cs jdbc:postgresql://localhost:5432/testdb `
+  -u postgres -p testpass -t 30 `
+  -dp "D:\GitHub-Repositories\db-connection-check\drivers"
 ```
