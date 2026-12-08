@@ -1,0 +1,51 @@
+---
+date: 2026-12-08
+authors:
+  - justinchong
+categories:
+  - Tutorial
+links:
+  - career/index.md
+  - index.md
+---
+
+# Create a Simple PostgreSQL DB with Docker for `Dynatrace/db-connection-check` Testing
+
+This is to document the useful commands and step-by-step guide. This is for the setup in VSCode, PowerShell, and Docker Desktop to test the Dynatrace `db-connection-check` tool. 
+<!-- more -->
+
+## Getting the Image and Create 1 Instance
+
+```PowerShell
+docker pull postgres
+docker run --name test-postgres `
+  -e POSTGRES_PASSWORD=testpass `
+  -e POSTGRES_DB=testdb `
+  -p 5432:5432 `
+  -d `
+  postgres
+```
+
+## Setup the `Dynatrace/db-connection-check` Tool
+
+Get the source code of the tool from GitHub, [Dynatrace/db-connection-check](https://github.com/Dynatrace/db-connection-check).
+
+```PowerShell
+git clone https://github.com/Dynatrace/db-connection-check.git
+code .\db-connection-check
+```
+
+Build the tool with Java. Please ensure the OpenJDK is installed and it can be found on Microsoft website, [Download the Microsoft Build of OpenJDK](https://learn.microsoft.com/en-us/java/openjdk/download).
+
+```PowerShell
+cd .\db-connection-check
+./build.bat
+```
+
+## Test Run the Tool
+
+Download the JDBC driver if ActiveGate is not being used for the testing, [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/download/). Place the `.jar` file in `.\drivers\` directory. Execute the `run.bat` to test the connection. 
+
+```
+run.bat details -cs jdbc:postgresql://localhost:5432/testdb -u postgres -p testpass -t 30 -dp "D:\GitHub-Repositories\db-connection-check\drivers"
+```
