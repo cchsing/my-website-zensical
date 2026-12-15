@@ -10,9 +10,11 @@
         <meta name="author" content="Justin Chong">
       
       
-        <link rel="canonical" href="https://cchsing.github.io/my-website-zensical/blog/2026/12/08/testing-dynatracedb-connection-check-with-postgresql-container/">
+        <link rel="canonical" href="https://cchsing.github.io/my-website-zensical/blog/2026/12/16/12-16-dt-fips-prisma-audit-scan/">
       
       
+      
+        <link rel="prev" href="../../08/testing-dynatracedb-connection-check-with-database-container/">
       
       
       
@@ -24,7 +26,7 @@
     
     
       
-        <title>Testing Dynatrace/db-connection-check with PostgreSQL Container - My Website</title>
+        <title>12 16 DT FIPS Prisma Audit Scan - My Website</title>
       
     
     
@@ -114,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Testing Dynatrace/db-connection-check with PostgreSQL Container
+              12 16 DT FIPS Prisma Audit Scan
             
           </span>
         </div>
@@ -570,25 +572,6 @@
       
       
       
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Blog
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
       
       <a href="../../../../" class="md-nav__link md-nav__link--active">
         
@@ -605,70 +588,6 @@
   
 
       </a>
-      
-        
-
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#getting-the-image-and-create-single-instance" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Getting the Image and Create Single Instance
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#setup-the-dynatracedb-connection-check-tool" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Setup the <code>Dynatrace/db-connection-check</code> Tool
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#test-run-the-tool" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Test Run the Tool
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-the-tool-in-dynatrace-activegate" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Run the Tool in Dynatrace ActiveGate
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -834,6 +753,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../category/issue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Issue
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../category/tutorial/" class="md-nav__link">
         
   
@@ -981,13 +927,6 @@
                     
                     
                     
-                      
-                    
-                    
-                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-                      <div class="md-sidebar-button__wrapper">
-                        <label class="md-sidebar-button" for="__toc"></label>
-                      </div>
                     
                   
                   <div class="md-sidebar__inner">
@@ -998,60 +937,6 @@
   
   
   
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      On this page
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#getting-the-image-and-create-single-instance" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Getting the Image and Create Single Instance
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#setup-the-dynatracedb-connection-check-tool" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Setup the <code>Dynatrace/db-connection-check</code> Tool
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#test-run-the-tool" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Test Run the Tool
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#run-the-tool-in-dynatrace-activegate" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Run the Tool in Dynatrace ActiveGate
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
   
 </nav>
                   </div>
@@ -1109,7 +994,7 @@
                       <div class="md-nav__link">
                         
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3M16 2v3"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></svg>
-                        <time datetime="2026-12-08 00:00:00+00:00" class="md-ellipsis">December 8, 2026</time>
+                        <time datetime="2026-12-16 00:00:00+00:00" class="md-ellipsis">December 16, 2026</time>
                       </div>
                     </li>
                     
@@ -1117,7 +1002,7 @@
                         <div class="md-nav__link">
                           
                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-calendar-clock" viewBox="0 0 24 24"><path d="M16 14v2.2l1.6 1M16 2v3M21 7.338V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h2.338M3 9h5.859M8 2v3"/><circle cx="16" cy="16" r="6"/></svg>
-                          <time datetime="2026-12-09 00:00:00+00:00" class="md-ellipsis">December 9, 2026</time>
+                          <time datetime="2026-12-16 00:00:00+00:00" class="md-ellipsis">December 16, 2026</time>
                         </div>
                       </li>
                     
@@ -1129,7 +1014,7 @@
                           <span class="md-ellipsis">
                             in
                             
-                              <a href="../../../../category/tutorial/">Tutorial</a></span>
+                              <a href="../../../../category/issue/">Issue</a></span>
                         </div>
                       </li>
                     
@@ -1141,7 +1026,7 @@
                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
                           <span class="md-ellipsis">
                             
-                              2 min read
+                              1 min read
                             
                           </span>
                         </div>
@@ -1259,104 +1144,9 @@
   
 
 
-<h1 id="testing-dynatracedb-connection-check-with-postgresql-container">Testing <code>Dynatrace/db-connection-check</code> with PostgreSQL Container<a class="headerlink" href="#testing-dynatracedb-connection-check-with-postgresql-container" title="Permanent link">&para;</a></h1>
-<p>This is to document the useful commands and step-by-step guide. The whole setup is in VSCode, PowerShell, and Docker Desktop to test the Dynatrace <code>db-connection-check</code> tool. </p>
-<!-- more -->
+  <h1>12 16 DT FIPS Prisma Audit Scan</h1>
 
-<h2 id="getting-the-image-and-create-single-instance">Getting the Image and Create Single Instance<a class="headerlink" href="#getting-the-image-and-create-single-instance" title="Permanent link">&para;</a></h2>
-<div class="language-PowerShell highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">docker</span> <span class="n">pull</span> <span class="n">postgres</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">docker</span> <span class="n">run</span> <span class="n">-d</span> <span class="p">`</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  <span class="p">-</span><span class="n">-name</span> <span class="nb">test-postgres</span> <span class="p">`</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  <span class="n">-e</span> <span class="n">POSTGRES_PASSWORD</span><span class="p">=</span><span class="n">testpass</span> <span class="p">`</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  <span class="n">-e</span> <span class="n">POSTGRES_DB</span><span class="p">=</span><span class="n">testdb</span> <span class="p">`</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  <span class="n">-p</span> <span class="n">5432</span><span class="p">:</span><span class="n">5432</span> <span class="p">`</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  <span class="n">postgres</span>
-</span></code></pre></div>
-<div class="language-PowerShell highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">docker</span> <span class="n">pull</span> <span class="n">mysql</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">docker</span> <span class="n">run</span> <span class="n">-d</span> <span class="p">`</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>  <span class="p">-</span><span class="n">-name</span> <span class="nb">test-mysql</span> <span class="p">`</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>  <span class="n">-e</span> <span class="n">MYSQL_ROOT_PASSWORD</span><span class="p">=</span><span class="n">root</span> <span class="p">`</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>  <span class="n">-e</span> <span class="n">MYSQL_DATABASE</span><span class="p">=</span><span class="n">testdb</span> <span class="p">`</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>  <span class="n">-p</span> <span class="n">3306</span><span class="p">:</span><span class="n">3306</span> <span class="p">`</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>  <span class="n">mysql</span>
-</span></code></pre></div>
-<h2 id="setup-the-dynatracedb-connection-check-tool">Setup the <code>Dynatrace/db-connection-check</code> Tool<a class="headerlink" href="#setup-the-dynatracedb-connection-check-tool" title="Permanent link">&para;</a></h2>
-<p>Get the source code of the tool from GitHub, <a href="https://github.com/Dynatrace/db-connection-check">Dynatrace/db-connection-check</a>.</p>
-<div class="language-PowerShell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">git</span> <span class="n">clone</span> <span class="n">https</span><span class="p">://</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="p">/</span><span class="n">Dynatrace</span><span class="p">/</span><span class="n">db-connection-check</span><span class="p">.</span><span class="n">git</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">code</span> <span class="p">.\</span><span class="n">db-connection-check</span>
-</span></code></pre></div>
-<p>Build the tool with Java. Please ensure the OpenJDK is installed and it can be found on Microsoft website, <a href="https://learn.microsoft.com/en-us/java/openjdk/download">Download the Microsoft Build of OpenJDK</a>.</p>
-<div class="language-PowerShell highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">cd </span><span class="p">.\</span><span class="n">db-connection-check</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="p">.\</span><span class="n">build</span><span class="p">.</span><span class="n">bat</span>
-</span></code></pre></div>
-<div class="language-text highlight"><span class="filename">output</span><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>db-connection-check
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>└───connectionTool
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    │   Main.class
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    │   
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    ├───cmd
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    │       ConfigArguments.class
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>    │       DetailsArgument.class
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    │       HelpArgument.class
-</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>    │       
-</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>    ├───constants
-</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>    │       ConnectionConstant.class
-</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>    │       DriverPathProvider.class
-</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>    │       SSLConstant.class
-</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>    │       
-</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>    ├───endpoints
-</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>    │       DatabaseProvider.class
-</span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>    │       DB2Endpoint.class
-</span><span id="__span-4-18"><a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a>    │       DetailsProvider$1.class
-</span><span id="__span-4-19"><a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>    │       DetailsProvider.class
-</span><span id="__span-4-20"><a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a>    │       HanaDBEndpoint.class
-</span><span id="__span-4-21"><a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a>    │       IConnection.class
-</span><span id="__span-4-22"><a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a>    │       MSQLEndpoint.class
-</span><span id="__span-4-23"><a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a>    │       MySQLEndpoint.class
-</span><span id="__span-4-24"><a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a>    │       OracleEndpoint.class
-</span><span id="__span-4-25"><a id="__codelineno-4-25" name="__codelineno-4-25" href="#__codelineno-4-25"></a>    │       PostgreSQLEndpoint.class
-</span><span id="__span-4-26"><a id="__codelineno-4-26" name="__codelineno-4-26" href="#__codelineno-4-26"></a>    │       SnowflakeEndpoint.class
-</span><span id="__span-4-27"><a id="__codelineno-4-27" name="__codelineno-4-27" href="#__codelineno-4-27"></a>    │       
-</span><span id="__span-4-28"><a id="__codelineno-4-28" name="__codelineno-4-28" href="#__codelineno-4-28"></a>    ├───exceptions
-</span><span id="__span-4-29"><a id="__codelineno-4-29" name="__codelineno-4-29" href="#__codelineno-4-29"></a>    │       DriverNotFoundException.class
-</span><span id="__span-4-30"><a id="__codelineno-4-30" name="__codelineno-4-30" href="#__codelineno-4-30"></a>    │       
-</span><span id="__span-4-31"><a id="__codelineno-4-31" name="__codelineno-4-31" href="#__codelineno-4-31"></a>    └───utills
-</span><span id="__span-4-32"><a id="__codelineno-4-32" name="__codelineno-4-32" href="#__codelineno-4-32"></a>            ConnectionMode.class
-</span><span id="__span-4-33"><a id="__codelineno-4-33" name="__codelineno-4-33" href="#__codelineno-4-33"></a>            DriverLoader$1.class
-</span><span id="__span-4-34"><a id="__codelineno-4-34" name="__codelineno-4-34" href="#__codelineno-4-34"></a>            DriverLoader.class
-</span><span id="__span-4-35"><a id="__codelineno-4-35" name="__codelineno-4-35" href="#__codelineno-4-35"></a>            LogSaver.class
-</span><span id="__span-4-36"><a id="__codelineno-4-36" name="__codelineno-4-36" href="#__codelineno-4-36"></a>            Verifier.class
-</span></code></pre></div>
-<h2 id="test-run-the-tool">Test Run the Tool<a class="headerlink" href="#test-run-the-tool" title="Permanent link">&para;</a></h2>
-<p>Download the JDBC driver if ActiveGate is not being used for the testing, <a href="https://jdbc.postgresql.org/download/">PostgreSQL JDBC Driver</a>. Place the <code>.jar</code> file in <code>.\drivers\</code> directory. Execute the <code>run.bat</code> to test the connection. </p>
-<div class="language-PowerShell highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">.\</span><span class="n">run</span><span class="p">.</span><span class="n">bat</span> <span class="n">details</span> <span class="p">`</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>  <span class="n">-cs</span> <span class="n">jdbc</span><span class="p">:</span><span class="n">postgresql</span><span class="p">://</span><span class="n">localhost</span><span class="p">:</span><span class="n">5432</span><span class="p">/</span><span class="n">testdb</span> <span class="p">`</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>  <span class="n">-u</span> <span class="n">postgres</span> <span class="n">-p</span> <span class="n">testpass</span> <span class="n">-t</span> <span class="n">30</span> <span class="p">`</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>  <span class="n">-dp</span> <span class="s2">"D:\GitHub-Repositories\db-connection-check\drivers"</span>
-</span></code></pre></div>
-<div class="language-text highlight"><span class="filename">output</span><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Host is reachable
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>Connection through JDBC successfull!
-</span></code></pre></div>
-<div class="language-PowerShell highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="p">.\</span><span class="n">run</span><span class="p">.</span><span class="n">bat</span> <span class="n">details</span> <span class="p">`</span>
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>  <span class="n">-cs</span> <span class="n">jdbc</span><span class="p">:</span><span class="n">mysql</span><span class="p">://</span><span class="n">localhost</span><span class="p">:</span><span class="n">3306</span><span class="p">/</span><span class="n">testdb</span> <span class="p">`</span>
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>  <span class="n">-u</span> <span class="n">root</span> <span class="n">-p</span> <span class="n">root</span> <span class="n">-t</span> <span class="n">30</span> <span class="p">`</span>
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>  <span class="n">-dp</span> <span class="s2">"D:\GitHub-Repositories\db-connection-check\drivers"</span>
-</span></code></pre></div>
-<h2 id="run-the-tool-in-dynatrace-activegate">Run the Tool in Dynatrace ActiveGate<a class="headerlink" href="#run-the-tool-in-dynatrace-activegate" title="Permanent link">&para;</a></h2>
-<p>Transfer the whole directory with the compiled class into the ActiveGate server (Linux). </p>
-<div class="language-Bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">PATH</span><span class="o">=</span>/opt/dynatrace/gateway/jre/bin:<span class="nv">$PATH</span><span class="w"> </span><span class="c1"># (1)!</span>
-</span></code></pre></div>
-<ol>
-<li>To use the ActiveGate JRE to run the tool.</li>
-</ol>
-<p>Run the tool without specifying the driver path. It will make use of the JDBC driver <code>.jar</code> file in the ActiveGate.</p>
-<div class="language-Bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>./run.sh<span class="w"> </span>details<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span>-cs<span class="w"> </span>jdbc:postgresql://localhost:5432/testdb<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">  </span>-u<span class="w"> </span>postgres<span class="w"> </span>-p<span class="w"> </span>testpass<span class="w"> </span>-t<span class="w"> </span><span class="m">30</span><span class="w"> </span>
-</span></code></pre></div>
-<div class="admonition tip">
-<p class="admonition-title">Tip</p>
-<p>There might be some line endings problem with the <code>./run.sh</code>. Fix with <code>sed -i 's/\r$//' ./run.sh</code>.</p>
-</div>
+
 
   
 
@@ -1398,6 +1188,30 @@
       
         <footer class="md-footer">
   
+    
+      
+        
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../08/testing-dynatracedb-connection-check-with-database-container/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Testing Dynatrace&#x2f;db-connection-check with Database Container">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Testing Dynatrace/db-connection-check with Database Container
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
     
   
   <div class="md-footer-meta md-typeset">
